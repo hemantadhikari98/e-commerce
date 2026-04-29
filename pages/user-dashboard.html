@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- boostrap link -->
+     <link rel="stylesheet" href="../common/css/bootstrap.min.css">
+     <script src="../common/js/bootstrap.bundle.min.js"></script>
+     <!-- sweet alert link -->
+      <script src="../common/js/sweetalert.min.js"></script>
+      <!-- animate css link -->
+       <link rel="stylesheet" href="../common/css/animate.min.css">
+       <!-- font awesome link -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Home Panel</title>
+</head>
+<body>
+    <!-- start nav bar coding -->
+    <div class="navbar-box"></div>
+
+    <!-- start main page coding -->
+    <div class="container bg-white p-4 shadow-lg mb-4" style="margin-top: 70px;">
+        <h3 class="text-center fw-bold mb-3">All Order Data</h3>
+        <hr>
+        <div class="row mb-5 p-4">
+        <div class="col-md-12 p-4 table-responsive bg-white">
+            <table class="table text-center table-striped">
+                <thead>
+                    <tr>
+                        <th class="text-nowrap">Sr</th>
+                        <th class="text-nowrap">Product</th>
+                        <th class="text-nowrap">Title</th>
+                        <th class="text-nowrap">Quantity</th>
+                        <th class="text-nowrap">Price</th>
+                        <th class="text-nowrap">Address</th>
+                        <th class="text-nowrap">State</th>
+                        <th class="text-nowrap">Country</th>
+                        <th class="text-nowrap">Pincode</th>
+                        <th class="text-nowrap">Purchase</th>
+                        <th class="text-nowrap">Name</th>
+                        <th class="text-nowrap">Username</th>
+                        <th class="text-nowrap">Mobile</th>
+                        <th class="text-nowrap">Status</th>
+                        <th class="text-nowrap">Otp</th>
+                        <th class="text-nowrap">Action</th>
+                    </tr>
+                </thead>
+                <tbody class="all-order-list">
+                </tbody>
+            </table>
+        </div>
+        </div>
+        <h3 class="text-center fw-bold mb-3">All Deliver Data</h3>
+        <hr>
+        <div class="row mb-5 p-4">
+        <div class="col-md-12 p-4 table-responsive bg-white">
+            <table class="table text-center table-striped">
+                <thead>
+                    <tr>
+                        <th class="text-nowrap">Sr</th>
+                        <th class="text-nowrap">Product</th>
+                        <th class="text-nowrap">Title</th>
+                        <th class="text-nowrap">Quantity</th>
+                        <th class="text-nowrap">Price</th>
+                        <th class="text-nowrap">Address</th>
+                        <th class="text-nowrap">State</th>
+                        <th class="text-nowrap">Country</th>
+                        <th class="text-nowrap">Pincode</th>
+                        <th class="text-nowrap">Purchase</th>
+                        <th class="text-nowrap">Name</th>
+                        <th class="text-nowrap">Username</th>
+                        <th class="text-nowrap">Mobile</th>
+                        <th class="text-nowrap">Status</th>
+                        <th class="text-nowrap">Otp</th>
+                        <th class="text-nowrap">Action</th>
+                    </tr>
+                </thead>
+                <tbody class="all-deliver-list">
+                </tbody>
+            </table>
+        </div>
+        </div>
+    </div>
+
+    <!-- start footer coding -->
+   <div class="footer-box"></div>
+
+    <!-- custom script coding -->
+     <script src="../common/js/common.js"></script>
+     <script src="../js/dynamic.js"></script>
+     <script src="js/user-dashboard.js"></script>
+    <script>
+        const navbarBox = document.querySelector(".navbar-box");
+        const footerBox = document.querySelector(".footer-box");
+        const aboutBox = document.querySelector(".about-box");
+        dynamicRequest(navbarBox,"nav.html");
+        dynamicRequest(footerBox,"footer.html");
+    </script>
+</body>
+</html>

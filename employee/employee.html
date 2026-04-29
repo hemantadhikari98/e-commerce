@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- boostrap link -->
+     <link rel="stylesheet" href="../common/css/bootstrap.min.css">
+     <script src="../common/js/bootstrap.bundle.min.js"></script>
+     <!-- sweet alert link -->
+      <script src="../common/js/sweetalert.min.js"></script>
+      <!-- animate css link -->
+       <link rel="stylesheet" href="../common/css/animate.min.css">
+       <!-- font awesome link -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <!-- custom css link -->
+         <link rel="stylesheet" href="css/employee.css">
+    <title>Employee Panel</title>
+</head>
+<body>
+<div class="container-fluid">
+        <div class="side-nav side-nav-open">
+        <button access-link="dynamic/branding_design.html" class="btn collapse-item text-white fw-bold w-100" style="font-size: 20px;">
+        <i class="fa fa-image float-start mt-2"></i>Branding Details</button>
+        
+        <button class="btn collapse-btn text-white fw-bold w-100" style="font-size: 20px;"><i class="fa fa-home mt-2 mx-2"></i>H Page Design <i class="fa fa-angle-down float-end mt-2"></i>
+        </button>
+        <ul class="collapse">
+            <li access-link="dynamic/headershowcase_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">Header Showcase</li>
+            <li access-link="dynamic/categoryshowcase_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">Category Showcase</li>
+        </ul>
+        <button class="btn collapse-btn text-white fw-bold w-100" style="font-size: 20px;"><i class="fa fa-shopping-cart float-start mt-2"></i>Stocks Update <i class="fa fa-angle-down float-end mt-2"></i>
+        </button>
+        <ul class="collapse">
+            <li access-link="dynamic/cat_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">Create Category</li>
+            <li access-link="dynamic/brand_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">Create Brands</li>
+            <li access-link="dynamic/product_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">Create Products</li>
+        </ul>
+        <button class="btn collapse-btn text-white fw-bold w-100" style="font-size: 20px;"><i class="fa fa-map float-start mt-2"></i>Set Addresses <i class="fa fa-angle-down float-end mt-2"></i>
+        </button>
+        <ul class="collapse">
+            <li access-link="dynamic/deliveryarea_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">Set Delivery Area</li>
+            <li access-link="dynamic/deliveryman_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">Set Delivary Man</li>
+        </ul>
+         <button class="btn collapse-btn text-white fw-bold w-100" style="font-size: 20px;"><i class="fa fa-cog float-start mt-2"></i>Manage Order<i class="fa fa-angle-down float-end mt-2"></i>
+        </button>
+        <ul class="collapse show">
+            <li access-link="dynamic/allorder_design.html" class="collapse-item list-group-item border-0 border-start text-white bg-transparent">All Order Data</li>
+            <li access-link="dynamic/alldeliver_design.html" class="active collapse-item list-group-item border-0 border-start text-white bg-transparent">All Deliver Data</li>
+        </ul>
+    </div>
+    <div class="page page-open"> 
+    </div>
+</div>
+
+    <!-- custom script coding -->
+    <script src="js/employee.js"></script>
+    <script src="../common/js/common.js"></script>
+</body>
+</html>

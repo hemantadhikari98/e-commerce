@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- boostrap link -->
+     <link rel="stylesheet" href="../common/css/bootstrap.min.css">
+     <script src="common/js/bootstrap.bundle.min.js"></script>
+     <!-- sweet alert link -->
+      <script src="../common/js/sweetalert.min.js"></script>
+      <!-- animate css link -->
+       <link rel="stylesheet" href="../common/css/animate.min.css">
+       <!-- font awesome link -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Home Panel</title>
+</head>
+<body>
+    <!-- start nav bar coding -->
+    <div class="navbar-box"></div>
+
+    <!-- start main page coding -->
+    <div class="container bg-white p-4 shadow-lg mb-4" style="margin-top: 70px;">
+        <h3 class="text-center fw-bold mb-3">Privacy Policy</h3>
+        <hr>
+        <div class="privacy-box">
+
+        </div>
+    </div>
+
+    <!-- satar footer coding -->
+   <div class="footer-box"></div>
+
+    <!-- custom script coding -->
+     <script src="../common/js/common.js"></script>
+     <script src="../js/dynamic.js"></script>
+    
+    <script>
+        const navbarBox = document.querySelector(".navbar-box");
+        const footerBox = document.querySelector(".footer-box");
+        const privacyBox = document.querySelector(".privacy-box");
+        dynamicRequest(navbarBox,"nav.html");
+        dynamicRequest(footerBox,"footer.html");
+        privacyBox.innerHTML = brandingData[0].b_privacy;
+    </script>
+</body>
+</html>
